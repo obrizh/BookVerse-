@@ -1,0 +1,174 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5eee6;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #795548;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #4e342e;
+    padding: 10px;
+    text-align: center;
+}
+
+main {
+    padding: 15px;
+}
+
+section {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+h1, h2, h3 {
+    color: #795548;
+}
+
+footer {
+    background-color: #4e342e;
+    color: white;
+    padding: 10px;
+    text-align: center;
+
+input {
+    padding: 10px;
+    width: 80%;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #795548;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #4e342e;
+}
+
+section {
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+  .book {
+    background-color: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+
+  .book h2 {
+    color: #795548;
+    margin-bottom: 10px;
+}
+
+.book p {
+    line-height: 1.6;
+}
+
+  footer {
+    background-color: #4e342e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+  nav {
+    background-color: #4e342e;
+    padding: 12px;
+    text-align: center;
+    position: sticky;
+top: 0;
+  
+}
+
+  
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+  
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .book {
+        padding: 12px;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+button {
+    background-color: #795548;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+img.book-cover {
+    width: 120px !important;
+    height: 170px !important;
+    max-width: 120px !important;
+    max-height: 170px !important;
+    object-fit: contain !important;
+    display: block;
+    margin: 10px auto;
+}
+
+  .welcome-banner {
+    background-color: #ead8c5;
+    text-align: center;
+    padding: 30px 15px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.welcome-banner h1 {
+    color: #4e342e;
+    margin-bottom: 10px;
+}
+
+.welcome-banner p {
+    color: #5d4037;
+    line-height: 1.6;
+}
+
+  .book {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+  .book-cover {
+    border: 2px solid #ead8c5;
+    border-radius: 8px;
+    padding: 3px;
+    background-color: white;
+  }
