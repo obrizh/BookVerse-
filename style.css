@@ -1,174 +1,185 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f5eee6;
-    margin: 0;
-    padding: 0;
-}
-
-header {
-    background-color: #795548;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-nav {
-    background-color: #4e342e;
-    padding: 10px;
-    text-align: center;
-}
-
-main {
-    padding: 15px;
-}
-
-section {
-    background-color: white;
-    padding: 15px;
-    margin-bottom: 15px;
-}
-
-h1, h2, h3 {
-    color: #795548;
-}
-
-footer {
-    background-color: #4e342e;
-    color: white;
-    padding: 10px;
-    text-align: center;
-
-input {
-    padding: 10px;
-    width: 80%;
-    margin-bottom: 10px;
-}
-
-button {
-    background-color: #795548;
-    color: white;
-    padding: 10px 15px;
-    border: none;
-    border-radius: 5px;
-}
-
-button:hover {
-    background-color: #4e342e;
-}
-
-section {
-    border-radius: 8px;
-    margin-bottom: 15px;
-}
-
-  .book {
-    background-color: white;
-    padding: 15px;
-    margin: 15px 0;
-    border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-  }
-
-  .book h2 {
-    color: #795548;
-    margin-bottom: 10px;
-}
-
-.book p {
-    line-height: 1.6;
-}
-
-  footer {
-    background-color: #4e342e;
-    color: white;
-    text-align: center;
-    padding: 15px;
-    margin-top: 20px;
-}
-
-  nav {
-    background-color: #4e342e;
-    padding: 12px;
-    text-align: center;
-    position: sticky;
-top: 0;
-  
-}
-
-  
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-    font-weight: bold;
-}
-  
-@media (max-width: 600px) {
-    nav a {
-        display: inline-block;
-        margin: 5px;
-        font-size: 14px;
-    }
-
-    .book {
-        padding: 12px;
-    }
+* {
+    box-sizing: border-box;
 }
 
 html {
     scroll-behavior: smooth;
 }
 
-button {
-    background-color: #795548;
-    color: white;
-    padding: 10px 15px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    margin: 10px;
-}
-
-img.book-cover {
-    width: 120px !important;
-    height: 170px !important;
-    max-width: 120px !important;
-    max-height: 170px !important;
-    object-fit: contain !important;
-    display: block;
-    margin: 10px auto;
-}
-
-  .welcome-banner {
-    background-color: #ead8c5;
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5eee6;
+    color: #4e342e;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
     text-align: center;
-    padding: 30px 15px;
-    border-radius: 10px;
-    margin: 20px 0;
+}
+
+/* Navigation */
+nav {
+    background-color: #4e342e;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #e6c9a8;
+}
+
+/* Welcome Banner */
+.welcome-banner {
+    background-color: #ead8c5;
+    padding: 65px 20px;
+    margin: 30px auto;
+    border-radius: 15px;
+    max-width: 1100px;
 }
 
 .welcome-banner h1 {
     color: #4e342e;
+    font-size: 38px;
     margin-bottom: 10px;
 }
 
 .welcome-banner p {
-    color: #5d4037;
-    line-height: 1.6;
+    font-size: 18px;
 }
 
-  .book {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+/* Headings */
+h2, h3 {
+    color: #795548;
+}
+
+body > h2 {
+    font-size: 28px;
+    margin-top: 35px;
+}
+
+/* Buttons */
+button {
+    background-color: #795548;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 10px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #4e342e;
+    transform: translateY(-2px);
+}
+
+/* Search */
+input {
+    padding: 12px;
+    width:  min(350px, 75%);
+    border: 1px solid #c8a990;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+/* Book Cards */
+.book {
+    background-color: white;
+    display: inline-block;
+    vertical-align: top;
+    width: 280px;
+    min-height: 390px;
+    padding: 22px;
+    margin: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .book:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
 }
 
-  .book-cover {
-    border: 2px solid #ead8c5;
+.book h2, .book h3 {
+    font-size: 21px;
+}
+
+.book p {
+    font-size: 14px;
+}
+
+.book-cover {
+    width: 150px !important;
+    height: 200px !important;
+    object-fit: contain;
+    display: block;
+    margin: 15px auto;
     border-radius: 8px;
-    padding: 3px;
-    background-color: white;
-  }
+}
+
+/* About and Contact */
+#about {
+    margin-top: 40px;
+}
+
+#about + p {
+    max-width: 750px;
+    margin: 15px auto 35px;
+    padding: 0 20px;
+}
+
+#contact {
+    background-color: #ead8c5;
+    padding: 35px 20px;
+    margin-top: 30px;
+}
+
+/* Footer */
+footer {
+    background-color: #4e342e;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Mobile Layout */
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+        font-size: 14px;
+    }
+
+    .welcome-banner {
+        margin: 15px;
+        padding: 40px 15px;
+    }
+
+    .welcome-banner h1 {
+        font-size: 28px;
+    }
+
+    .book {
+        width: 85%;
+        max-width: 320px;
+        margin: 12px auto;
+    }
+
+    input {
+        width: 85%;
+    }
+}
